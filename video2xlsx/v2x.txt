@@ -1,0 +1,2 @@
+/media/hyl/DataDisk/pycharm_workspace/FPro/video2code参考这里面的逻辑，在这里面写项目，将/media/hyl/DataDisk/pycharm_workspace/FPro/video2xlsx/xlsx1.mp4视频中的xlsx表格提取成xlsx1.xlsx保存在/media/hyl/DataDisk/pycharm_workspac
+e/FPro/video2xlsx下
